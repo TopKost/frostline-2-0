@@ -1,0 +1,13 @@
+schema_version: 1
+framework:
+  version: 1.3.0
+  last_upgraded: 2026-11-09
+engine:
+  name: Godot
+  version: "4.7.2"
+  language: GDScript
+  code_root: scripts
+  test_root: tests
+modes:
+  rigor: minimal
+  automation: collaborative

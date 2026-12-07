@@ -1,0 +1,29 @@
+{
+  "enabledPlugins": {
+    "feature-dev@claude-plugins-official": true,
+    "code-review@claude-plugins-official": true,
+    "code-simplifier@claude-plugins-official": true,
+    "godot-dev@godot-dev": false
+  },
+  "extraKnownMarketplaces": {
+    "claude-plugins-official": {
+      "source": {
+        "source": "github",
+        "repo": "anthropics/claude-plugins-official",
+        "sparsePaths": [
+          ".claude-plugin",
+          "plugins"
+        ]
+      }
+    }
+  },
+  "permissions": {
+    "defaultMode": "manual",
+    "ask": [
+      "Agent"
+    ]
+  },
+  "enabledMcpjsonServers": [
+    "godot"
+  ]
+}
