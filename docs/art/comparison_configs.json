@@ -1,0 +1,31 @@
+{
+  "_note": "Isolated comparison configurations for the Phase 00.1 resolution test. These do not change the main scene or the prototype. Anchors are fractions of the canvas (0..1): anchor_fx/fy is the sprite's base point (bottom centre). The explorer target height is the design target for hand-drawn art; sprites are never scaled to hit it.",
+  "resolutions": [
+    {
+      "id": "res_480x270",
+      "viewport": [480, 270],
+      "display_scale": 4,
+      "display_size": [1920, 1080],
+      "background": [200, 216, 228, 255],
+      "explorer_target_height_px": [32, 40],
+      "placements": [
+        { "file": "conifer.png", "anchor_fx": 0.22, "anchor_fy": 0.78 },
+        { "file": "arch.png", "anchor_fx": 0.66, "anchor_fy": 0.56 },
+        { "file": "explorer.png", "anchor_fx": 0.46, "anchor_fy": 0.86 }
+      ]
+    },
+    {
+      "id": "res_640x360",
+      "viewport": [640, 360],
+      "display_scale": 3,
+      "display_size": [1920, 1080],
+      "background": [200, 216, 228, 255],
+      "explorer_target_height_px": [40, 48],
+      "placements": [
+        { "file": "conifer.png", "anchor_fx": 0.22, "anchor_fy": 0.78 },
+        { "file": "arch.png", "anchor_fx": 0.66, "anchor_fy": 0.56 },
+        { "file": "explorer.png", "anchor_fx": 0.46, "anchor_fy": 0.86 }
+      ]
+    }
+  ]
+}
