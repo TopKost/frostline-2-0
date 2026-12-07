@@ -1,13 +1,8 @@
 [gd_scene format=3]
 
-[ext_resource type="Texture2D" path="res://assets/candidates/phase003/native/terrain_snow_640x360.png" id="tex_ground"]
 [ext_resource type="Texture2D" path="res://assets/candidates/phase002/native/conifer_native.png" id="tex_conifer"]
 [ext_resource type="Texture2D" path="res://assets/candidates/phase002/native/arch_native.png" id="tex_arch"]
 [ext_resource type="Texture2D" path="res://assets/candidates/phase003/native/explorer_40x56.png" id="tex_explorer"]
-[ext_resource type="Texture2D" path="res://assets/candidates/phase003/native/rock_snow_a.png" id="tex_rock_a"]
-[ext_resource type="Texture2D" path="res://assets/candidates/phase003/native/rock_snow_b.png" id="tex_rock_b"]
-[ext_resource type="Texture2D" path="res://assets/candidates/phase003/native/berry_bush_a.png" id="tex_bush_a"]
-[ext_resource type="Texture2D" path="res://assets/candidates/phase003/native/berry_bush_b.png" id="tex_bush_b"]
 
 [node name="VisualTest640" type="Node2D"]
 
@@ -21,12 +16,14 @@ size = Vector2i(640, 360)
 render_target_update_mode = 4
 disable_3d = true
 
+[node name="NeutralBackdrop" type="ColorRect" parent="Display/Viewport640x360"]
+offset_right = 640.0
+offset_bottom = 360.0
+color = Color(0.87, 0.91, 0.94, 1)
+mouse_filter = 2
+
 [node name="World" type="Node2D" parent="Display/Viewport640x360"]
 y_sort_enabled = true
-
-[node name="Ground" type="Sprite2D" parent="Display/Viewport640x360/World"]
-texture = ExtResource("tex_ground")
-centered = false
 
 [node name="SnowyConifer" type="Sprite2D" parent="Display/Viewport640x360/World"]
 position = Vector2(170, 250)
@@ -39,30 +36,6 @@ position = Vector2(440, 250)
 texture = ExtResource("tex_arch")
 centered = false
 offset = Vector2(-64, -112)
-
-[node name="RockA" type="Sprite2D" parent="Display/Viewport640x360/World"]
-position = Vector2(120, 298)
-texture = ExtResource("tex_rock_a")
-centered = false
-offset = Vector2(-8, -12)
-
-[node name="RockB" type="Sprite2D" parent="Display/Viewport640x360/World"]
-position = Vector2(560, 302)
-texture = ExtResource("tex_rock_b")
-centered = false
-offset = Vector2(-9, -12)
-
-[node name="BerryBushA" type="Sprite2D" parent="Display/Viewport640x360/World"]
-position = Vector2(262, 270)
-texture = ExtResource("tex_bush_a")
-centered = false
-offset = Vector2(-6, -12)
-
-[node name="BerryBushB" type="Sprite2D" parent="Display/Viewport640x360/World"]
-position = Vector2(60, 262)
-texture = ExtResource("tex_bush_b")
-centered = false
-offset = Vector2(-6, -12)
 
 [node name="WinterExplorer" type="Sprite2D" parent="Display/Viewport640x360/World"]
 position = Vector2(320, 300)

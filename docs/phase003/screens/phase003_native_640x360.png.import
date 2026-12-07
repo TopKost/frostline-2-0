@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://4hrhoyhwlm5o"
-path="res://.godot/imported/rock_snow_b.png-4486d14a6df39d1bfbbd75d7e0c14d08.ctex"
+uid="uid://dhnyh45ms1uav"
+path="res://.godot/imported/phase003_native_640x360.png-6aa5300d639df7319cbe78261632f188.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/candidates/phase003/native/rock_snow_b.png"
-dest_files=["res://.godot/imported/rock_snow_b.png-4486d14a6df39d1bfbbd75d7e0c14d08.ctex"]
+source_file="res://docs/phase003/screens/phase003_native_640x360.png"
+dest_files=["res://.godot/imported/phase003_native_640x360.png-6aa5300d639df7319cbe78261632f188.ctex"]
 
 [params]
 
