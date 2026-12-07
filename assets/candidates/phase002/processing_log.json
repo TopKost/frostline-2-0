@@ -1,0 +1,80 @@
+[
+  {
+    "name": "explorer",
+    "source": "01_Winter_Explorer_CONCEPT.png",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "content_crop": [
+      549,
+      871
+    ],
+    "resampled_to": [
+      30,
+      48
+    ],
+    "canvas": [
+      32,
+      48
+    ],
+    "uniform_scale_factor": 0.05511,
+    "blue_fringe_pixels_removed": 0,
+    "stray_islands_removed_(<=4px)": 1,
+    "palette_colours_requested": 24,
+    "distinct_colours_used": 23,
+    "output": "explorer_native.png"
+  },
+  {
+    "name": "conifer",
+    "source": "02_Snowy_Conifer_CONCEPT.png",
+    "source_size": [
+      1059,
+      1486
+    ],
+    "content_crop": [
+      888,
+      1373
+    ],
+    "resampled_to": [
+      72,
+      112
+    ],
+    "canvas": [
+      80,
+      112
+    ],
+    "uniform_scale_factor": 0.08157,
+    "blue_fringe_pixels_removed": 1108,
+    "stray_islands_removed_(<=4px)": 7,
+    "palette_colours_requested": 32,
+    "distinct_colours_used": 31,
+    "output": "conifer_native.png"
+  },
+  {
+    "name": "arch",
+    "source": "03_Ancient_Stone_Arch_CONCEPT.png",
+    "source_size": [
+      1341,
+      1173
+    ],
+    "content_crop": [
+      1298,
+      1090
+    ],
+    "resampled_to": [
+      128,
+      112
+    ],
+    "canvas": [
+      128,
+      112
+    ],
+    "uniform_scale_factor": 0.10275,
+    "blue_fringe_pixels_removed": 4161,
+    "stray_islands_removed_(<=4px)": 2,
+    "palette_colours_requested": 32,
+    "distinct_colours_used": 31,
+    "output": "arch_native.png"
+  }
+]

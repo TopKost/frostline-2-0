@@ -1,0 +1,74 @@
+[
+  {
+    "file": "explorer_native.png",
+    "source_mode": "RGBA",
+    "size": [
+      32,
+      48
+    ],
+    "issues": [],
+    "transparent_corners": true,
+    "opaque_pixels": 847,
+    "semi_transparent_pixels": 0,
+    "distinct_colours": 23,
+    "content_bbox": [
+      1,
+      0,
+      31,
+      48
+    ],
+    "centre_x_offset_px": 0.0,
+    "lowest_row": 47,
+    "bottom_margin_px": 0,
+    "preview": "explorer_native_x4.png",
+    "verdict": "PASS"
+  },
+  {
+    "file": "conifer_native.png",
+    "source_mode": "RGBA",
+    "size": [
+      80,
+      112
+    ],
+    "issues": [],
+    "transparent_corners": true,
+    "opaque_pixels": 4044,
+    "semi_transparent_pixels": 0,
+    "distinct_colours": 31,
+    "content_bbox": [
+      4,
+      0,
+      76,
+      112
+    ],
+    "centre_x_offset_px": 0.0,
+    "lowest_row": 111,
+    "bottom_margin_px": 0,
+    "preview": "conifer_native_x4.png",
+    "verdict": "PASS"
+  },
+  {
+    "file": "arch_native.png",
+    "source_mode": "RGBA",
+    "size": [
+      128,
+      112
+    ],
+    "issues": [],
+    "transparent_corners": true,
+    "opaque_pixels": 7888,
+    "semi_transparent_pixels": 0,
+    "distinct_colours": 31,
+    "content_bbox": [
+      0,
+      0,
+      128,
+      112
+    ],
+    "centre_x_offset_px": 0.0,
+    "lowest_row": 111,
+    "bottom_margin_px": 0,
+    "preview": "arch_native_x4.png",
+    "verdict": "PASS"
+  }
+]

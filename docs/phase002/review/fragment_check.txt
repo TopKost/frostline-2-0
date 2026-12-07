@@ -1,0 +1,3 @@
+explorer: 1 opaque islands, largest 847 px, stray islands (<=4 px): 0
+conifer: 1 opaque islands, largest 4044 px, stray islands (<=4 px): 0
+arch: 1 opaque islands, largest 7888 px, stray islands (<=4 px): 0
