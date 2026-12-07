@@ -1,0 +1,26 @@
+[
+  {
+    "file": "explorer_32x48_modedown.png",
+    "source_mode": "RGBA",
+    "size": [
+      32,
+      48
+    ],
+    "issues": [],
+    "transparent_corners": true,
+    "opaque_pixels": 846,
+    "semi_transparent_pixels": 0,
+    "distinct_colours": 24,
+    "content_bbox": [
+      1,
+      0,
+      31,
+      48
+    ],
+    "centre_x_offset_px": 0.0,
+    "lowest_row": 47,
+    "bottom_margin_px": 0,
+    "preview": "explorer_32x48_modedown_x4.png",
+    "verdict": "PASS"
+  }
+]
