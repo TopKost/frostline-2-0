@@ -1,0 +1,490 @@
+[gd_scene format=3]
+[ext_resource type="Script" path="res://scripts/prototype/explorer_prototype.gd" id="script_explorer"]
+[ext_resource type="Texture2D" path="res://assets/prototype/ground_snowfield.png" id="tex_1"]
+[ext_resource type="Texture2D" path="res://assets/prototype/pine_a.png" id="tex_2"]
+[ext_resource type="Texture2D" path="res://assets/prototype/pine_b.png" id="tex_3"]
+[ext_resource type="Texture2D" path="res://assets/prototype/pine_c.png" id="tex_4"]
+[ext_resource type="Texture2D" path="res://assets/prototype/rock_a.png" id="tex_5"]
+[ext_resource type="Texture2D" path="res://assets/prototype/rock_b.png" id="tex_6"]
+[ext_resource type="Texture2D" path="res://assets/prototype/rock_c.png" id="tex_7"]
+[ext_resource type="Texture2D" path="res://assets/prototype/shrub_a.png" id="tex_8"]
+[ext_resource type="Texture2D" path="res://assets/prototype/tuft_a.png" id="tex_9"]
+[ext_resource type="Texture2D" path="res://assets/prototype/tuft_b.png" id="tex_10"]
+[ext_resource type="Texture2D" path="res://assets/prototype/arch_ruin.png" id="tex_11"]
+[ext_resource type="Texture2D" path="res://assets/prototype/explorer_sheet.png" id="tex_12"]
+[ext_resource type="Texture2D" path="res://assets/prototype/snowflake.png" id="tex_13"]
+[ext_resource type="Texture2D" path="res://assets/prototype/vignette.png" id="tex_14"]
+
+[sub_resource type="RectangleShape2D" id="shape_1"]
+size = Vector2(4, 4)
+
+[sub_resource type="RectangleShape2D" id="shape_2"]
+size = Vector2(4, 4)
+
+[sub_resource type="RectangleShape2D" id="shape_3"]
+size = Vector2(4, 4)
+
+[sub_resource type="RectangleShape2D" id="shape_4"]
+size = Vector2(4, 4)
+
+[sub_resource type="RectangleShape2D" id="shape_5"]
+size = Vector2(4, 4)
+
+[sub_resource type="RectangleShape2D" id="shape_6"]
+size = Vector2(4, 4)
+
+[sub_resource type="RectangleShape2D" id="shape_7"]
+size = Vector2(4, 4)
+
+[sub_resource type="RectangleShape2D" id="shape_8"]
+size = Vector2(4, 4)
+
+[sub_resource type="RectangleShape2D" id="shape_9"]
+size = Vector2(4, 4)
+
+[sub_resource type="RectangleShape2D" id="shape_10"]
+size = Vector2(8, 4)
+
+[sub_resource type="RectangleShape2D" id="shape_11"]
+size = Vector2(12, 4)
+
+[sub_resource type="RectangleShape2D" id="shape_12"]
+size = Vector2(6, 4)
+
+[sub_resource type="RectangleShape2D" id="shape_13"]
+size = Vector2(12, 4)
+
+[sub_resource type="RectangleShape2D" id="shape_14"]
+size = Vector2(8, 4)
+
+[sub_resource type="RectangleShape2D" id="shape_15"]
+size = Vector2(6, 4)
+
+[sub_resource type="RectangleShape2D" id="shape_16"]
+size = Vector2(12, 8)
+
+[sub_resource type="RectangleShape2D" id="shape_17"]
+size = Vector2(12, 8)
+
+[sub_resource type="RectangleShape2D" id="shape_18"]
+size = Vector2(8, 4)
+
+[sub_resource type="RectangleShape2D" id="shape_19"]
+size = Vector2(400, 8)
+
+[sub_resource type="RectangleShape2D" id="shape_20"]
+size = Vector2(400, 8)
+
+[sub_resource type="RectangleShape2D" id="shape_21"]
+size = Vector2(8, 300)
+
+[sub_resource type="RectangleShape2D" id="shape_22"]
+size = Vector2(8, 300)
+
+[node name="FrostlinePrototype" type="Node2D"]
+
+[node name="Ground" type="Sprite2D" parent="."]
+texture = ExtResource("tex_1")
+centered = false
+
+[node name="Lighting" type="CanvasModulate" parent="."]
+color = Color(0.8, 0.88, 1, 1)
+
+[node name="World" type="Node2D" parent="."]
+y_sort_enabled = true
+
+[node name="pine_a_00" type="Node2D" parent="World"]
+position = Vector2(54, 92)
+
+[node name="Sprite" type="Sprite2D" parent="World/pine_a_00"]
+texture = ExtResource("tex_2")
+centered = false
+offset = Vector2(-12, -40)
+
+[node name="Body0" type="StaticBody2D" parent="World/pine_a_00"]
+
+[node name="Shape" type="CollisionShape2D" parent="World/pine_a_00/Body0"]
+position = Vector2(0, -2)
+shape = SubResource("shape_1")
+
+[node name="pine_b_01" type="Node2D" parent="World"]
+position = Vector2(118, 206)
+
+[node name="Sprite" type="Sprite2D" parent="World/pine_b_01"]
+texture = ExtResource("tex_3")
+centered = false
+offset = Vector2(-14, -32)
+
+[node name="Body0" type="StaticBody2D" parent="World/pine_b_01"]
+
+[node name="Shape" type="CollisionShape2D" parent="World/pine_b_01/Body0"]
+position = Vector2(0, -2)
+shape = SubResource("shape_2")
+
+[node name="pine_c_02" type="Node2D" parent="World"]
+position = Vector2(270, 70)
+
+[node name="Sprite" type="Sprite2D" parent="World/pine_c_02"]
+texture = ExtResource("tex_4")
+centered = false
+offset = Vector2(-15, -46)
+
+[node name="Body0" type="StaticBody2D" parent="World/pine_c_02"]
+
+[node name="Shape" type="CollisionShape2D" parent="World/pine_c_02/Body0"]
+position = Vector2(0, -2)
+shape = SubResource("shape_3")
+
+[node name="pine_a_03" type="Node2D" parent="World"]
+position = Vector2(330, 190)
+
+[node name="Sprite" type="Sprite2D" parent="World/pine_a_03"]
+texture = ExtResource("tex_2")
+centered = false
+offset = Vector2(-12, -40)
+
+[node name="Body0" type="StaticBody2D" parent="World/pine_a_03"]
+
+[node name="Shape" type="CollisionShape2D" parent="World/pine_a_03/Body0"]
+position = Vector2(0, -2)
+shape = SubResource("shape_4")
+
+[node name="pine_c_04" type="Node2D" parent="World"]
+position = Vector2(40, 248)
+
+[node name="Sprite" type="Sprite2D" parent="World/pine_c_04"]
+texture = ExtResource("tex_4")
+centered = false
+offset = Vector2(-15, -46)
+
+[node name="Body0" type="StaticBody2D" parent="World/pine_c_04"]
+
+[node name="Shape" type="CollisionShape2D" parent="World/pine_c_04/Body0"]
+position = Vector2(0, -2)
+shape = SubResource("shape_5")
+
+[node name="pine_b_05" type="Node2D" parent="World"]
+position = Vector2(300, 250)
+
+[node name="Sprite" type="Sprite2D" parent="World/pine_b_05"]
+texture = ExtResource("tex_3")
+centered = false
+offset = Vector2(-14, -32)
+
+[node name="Body0" type="StaticBody2D" parent="World/pine_b_05"]
+
+[node name="Shape" type="CollisionShape2D" parent="World/pine_b_05/Body0"]
+position = Vector2(0, -2)
+shape = SubResource("shape_6")
+
+[node name="pine_c_06" type="Node2D" parent="World"]
+position = Vector2(96, 40)
+
+[node name="Sprite" type="Sprite2D" parent="World/pine_c_06"]
+texture = ExtResource("tex_4")
+centered = false
+offset = Vector2(-15, -46)
+
+[node name="Body0" type="StaticBody2D" parent="World/pine_c_06"]
+
+[node name="Shape" type="CollisionShape2D" parent="World/pine_c_06/Body0"]
+position = Vector2(0, -2)
+shape = SubResource("shape_7")
+
+[node name="pine_a_07" type="Node2D" parent="World"]
+position = Vector2(360, 40)
+
+[node name="Sprite" type="Sprite2D" parent="World/pine_a_07"]
+texture = ExtResource("tex_2")
+centered = false
+offset = Vector2(-12, -40)
+
+[node name="Body0" type="StaticBody2D" parent="World/pine_a_07"]
+
+[node name="Shape" type="CollisionShape2D" parent="World/pine_a_07/Body0"]
+position = Vector2(0, -2)
+shape = SubResource("shape_8")
+
+[node name="pine_b_08" type="Node2D" parent="World"]
+position = Vector2(232, 268)
+
+[node name="Sprite" type="Sprite2D" parent="World/pine_b_08"]
+texture = ExtResource("tex_3")
+centered = false
+offset = Vector2(-14, -32)
+
+[node name="Body0" type="StaticBody2D" parent="World/pine_b_08"]
+
+[node name="Shape" type="CollisionShape2D" parent="World/pine_b_08/Body0"]
+position = Vector2(0, -2)
+shape = SubResource("shape_9")
+
+[node name="rock_a_09" type="Node2D" parent="World"]
+position = Vector2(84, 150)
+
+[node name="Sprite" type="Sprite2D" parent="World/rock_a_09"]
+texture = ExtResource("tex_5")
+centered = false
+offset = Vector2(-7, -10)
+
+[node name="Body0" type="StaticBody2D" parent="World/rock_a_09"]
+
+[node name="Shape" type="CollisionShape2D" parent="World/rock_a_09/Body0"]
+position = Vector2(0, -2)
+shape = SubResource("shape_10")
+
+[node name="rock_b_10" type="Node2D" parent="World"]
+position = Vector2(236, 118)
+
+[node name="Sprite" type="Sprite2D" parent="World/rock_b_10"]
+texture = ExtResource("tex_6")
+centered = false
+offset = Vector2(-10, -12)
+
+[node name="Body0" type="StaticBody2D" parent="World/rock_b_10"]
+
+[node name="Shape" type="CollisionShape2D" parent="World/rock_b_10/Body0"]
+position = Vector2(0, -2)
+shape = SubResource("shape_11")
+
+[node name="rock_c_11" type="Node2D" parent="World"]
+position = Vector2(320, 150)
+
+[node name="Sprite" type="Sprite2D" parent="World/rock_c_11"]
+texture = ExtResource("tex_7")
+centered = false
+offset = Vector2(-5, -8)
+
+[node name="Body0" type="StaticBody2D" parent="World/rock_c_11"]
+
+[node name="Shape" type="CollisionShape2D" parent="World/rock_c_11/Body0"]
+position = Vector2(0, -2)
+shape = SubResource("shape_12")
+
+[node name="rock_b_12" type="Node2D" parent="World"]
+position = Vector2(160, 246)
+
+[node name="Sprite" type="Sprite2D" parent="World/rock_b_12"]
+texture = ExtResource("tex_6")
+centered = false
+offset = Vector2(-10, -12)
+
+[node name="Body0" type="StaticBody2D" parent="World/rock_b_12"]
+
+[node name="Shape" type="CollisionShape2D" parent="World/rock_b_12/Body0"]
+position = Vector2(0, -2)
+shape = SubResource("shape_13")
+
+[node name="rock_a_13" type="Node2D" parent="World"]
+position = Vector2(372, 220)
+
+[node name="Sprite" type="Sprite2D" parent="World/rock_a_13"]
+texture = ExtResource("tex_5")
+centered = false
+offset = Vector2(-7, -10)
+
+[node name="Body0" type="StaticBody2D" parent="World/rock_a_13"]
+
+[node name="Shape" type="CollisionShape2D" parent="World/rock_a_13/Body0"]
+position = Vector2(0, -2)
+shape = SubResource("shape_14")
+
+[node name="rock_c_14" type="Node2D" parent="World"]
+position = Vector2(20, 130)
+
+[node name="Sprite" type="Sprite2D" parent="World/rock_c_14"]
+texture = ExtResource("tex_7")
+centered = false
+offset = Vector2(-5, -8)
+
+[node name="Body0" type="StaticBody2D" parent="World/rock_c_14"]
+
+[node name="Shape" type="CollisionShape2D" parent="World/rock_c_14/Body0"]
+position = Vector2(0, -2)
+shape = SubResource("shape_15")
+
+[node name="shrub_a_15" type="Node2D" parent="World"]
+position = Vector2(140, 120)
+
+[node name="Sprite" type="Sprite2D" parent="World/shrub_a_15"]
+texture = ExtResource("tex_8")
+centered = false
+offset = Vector2(-6, -9)
+
+[node name="shrub_a_16" type="Node2D" parent="World"]
+position = Vector2(250, 205)
+
+[node name="Sprite" type="Sprite2D" parent="World/shrub_a_16"]
+texture = ExtResource("tex_8")
+centered = false
+offset = Vector2(-6, -9)
+
+[node name="shrub_a_17" type="Node2D" parent="World"]
+position = Vector2(60, 190)
+
+[node name="Sprite" type="Sprite2D" parent="World/shrub_a_17"]
+texture = ExtResource("tex_8")
+centered = false
+offset = Vector2(-6, -9)
+
+[node name="shrub_a_18" type="Node2D" parent="World"]
+position = Vector2(350, 100)
+
+[node name="Sprite" type="Sprite2D" parent="World/shrub_a_18"]
+texture = ExtResource("tex_8")
+centered = false
+offset = Vector2(-6, -9)
+
+[node name="tuft_a_19" type="Node2D" parent="World"]
+position = Vector2(105, 172)
+
+[node name="Sprite" type="Sprite2D" parent="World/tuft_a_19"]
+texture = ExtResource("tex_9")
+centered = false
+offset = Vector2(-3, -6)
+
+[node name="tuft_b_20" type="Node2D" parent="World"]
+position = Vector2(178, 228)
+
+[node name="Sprite" type="Sprite2D" parent="World/tuft_b_20"]
+texture = ExtResource("tex_10")
+centered = false
+offset = Vector2(-4, -7)
+
+[node name="tuft_a_21" type="Node2D" parent="World"]
+position = Vector2(268, 132)
+
+[node name="Sprite" type="Sprite2D" parent="World/tuft_a_21"]
+texture = ExtResource("tex_9")
+centered = false
+offset = Vector2(-3, -6)
+
+[node name="tuft_b_22" type="Node2D" parent="World"]
+position = Vector2(210, 100)
+
+[node name="Sprite" type="Sprite2D" parent="World/tuft_b_22"]
+texture = ExtResource("tex_10")
+centered = false
+offset = Vector2(-4, -7)
+
+[node name="tuft_a_23" type="Node2D" parent="World"]
+position = Vector2(20, 215)
+
+[node name="Sprite" type="Sprite2D" parent="World/tuft_a_23"]
+texture = ExtResource("tex_9")
+centered = false
+offset = Vector2(-3, -6)
+
+[node name="tuft_b_24" type="Node2D" parent="World"]
+position = Vector2(340, 280)
+
+[node name="Sprite" type="Sprite2D" parent="World/tuft_b_24"]
+texture = ExtResource("tex_10")
+centered = false
+offset = Vector2(-4, -7)
+
+[node name="tuft_a_25" type="Node2D" parent="World"]
+position = Vector2(300, 205)
+
+[node name="Sprite" type="Sprite2D" parent="World/tuft_a_25"]
+texture = ExtResource("tex_9")
+centered = false
+offset = Vector2(-3, -6)
+
+[node name="tuft_b_26" type="Node2D" parent="World"]
+position = Vector2(78, 110)
+
+[node name="Sprite" type="Sprite2D" parent="World/tuft_b_26"]
+texture = ExtResource("tex_10")
+centered = false
+offset = Vector2(-4, -7)
+
+[node name="arch_ruin_27" type="Node2D" parent="World"]
+position = Vector2(200, 160)
+
+[node name="Sprite" type="Sprite2D" parent="World/arch_ruin_27"]
+texture = ExtResource("tex_11")
+centered = false
+offset = Vector2(-36, -64)
+
+[node name="Body0" type="StaticBody2D" parent="World/arch_ruin_27"]
+
+[node name="Shape" type="CollisionShape2D" parent="World/arch_ruin_27/Body0"]
+position = Vector2(-22, -4)
+shape = SubResource("shape_16")
+
+[node name="Body1" type="StaticBody2D" parent="World/arch_ruin_27"]
+
+[node name="Shape" type="CollisionShape2D" parent="World/arch_ruin_27/Body1"]
+position = Vector2(22, -4)
+shape = SubResource("shape_17")
+
+[node name="Explorer" type="CharacterBody2D" parent="World"]
+position = Vector2(200, 204)
+script = ExtResource("script_explorer")
+
+[node name="Sprite" type="Sprite2D" parent="World/Explorer"]
+texture = ExtResource("tex_12")
+centered = false
+offset = Vector2(-8, -24)
+hframes = 3
+vframes = 4
+
+[node name="Shape" type="CollisionShape2D" parent="World/Explorer"]
+position = Vector2(0, -2)
+shape = SubResource("shape_18")
+
+[node name="Camera" type="Camera2D" parent="World/Explorer"]
+position = Vector2(0, -12)
+position_smoothing_enabled = true
+position_smoothing_speed = 6
+limit_left = 0
+limit_top = 0
+limit_right = 400
+limit_bottom = 300
+
+[node name="Snowfall" type="CPUParticles2D" parent="World/Explorer"]
+position = Vector2(0, -60)
+z_index = 5
+local_coords = false
+amount = 40
+lifetime = 7
+preprocess = 7
+texture = ExtResource("tex_13")
+emission_shape = 3
+emission_rect_extents = Vector2(190, 120)
+direction = Vector2(0.2, 1)
+spread = 10
+gravity = Vector2(2, 12)
+initial_velocity_min = 3
+initial_velocity_max = 8
+scale_amount_min = 0.7
+scale_amount_max = 1
+color = Color(0.95, 0.98, 1, 0.5)
+
+[node name="Bounds" type="StaticBody2D" parent="."]
+
+[node name="Wall0" type="CollisionShape2D" parent="Bounds"]
+position = Vector2(200, -4)
+shape = SubResource("shape_19")
+
+[node name="Wall1" type="CollisionShape2D" parent="Bounds"]
+position = Vector2(200, 304)
+shape = SubResource("shape_20")
+
+[node name="Wall2" type="CollisionShape2D" parent="Bounds"]
+position = Vector2(-4, 150)
+shape = SubResource("shape_21")
+
+[node name="Wall3" type="CollisionShape2D" parent="Bounds"]
+position = Vector2(404, 150)
+shape = SubResource("shape_22")
+
+[node name="Vignette" type="CanvasLayer" parent="."]
+layer = 10
+
+[node name="Image" type="TextureRect" parent="Vignette"]
+texture = ExtResource("tex_14")
+size = Vector2(320, 180)
+stretch_mode = 0
+mouse_filter = 2
